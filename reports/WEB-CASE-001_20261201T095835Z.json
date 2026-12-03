@@ -1,0 +1,578 @@
+{
+  "case_id": "WEB-CASE-001",
+  "generated_at": "2026-12-01T09:58:35.003112+00:00",
+  "detected_languages": [
+    "bn",
+    "en",
+    "hi",
+    "ml"
+  ],
+  "behaviour_profile": {
+    "dominant_behaviours": {
+      "fraud": 3,
+      "phishing": 1,
+      "malware_indicator": 1
+    },
+    "high_risk_items": 4,
+    "avg_confidence": 0.8362317565944186,
+    "avg_anomaly": 0.06189398630601752,
+    "india_legal_enrichment": [
+      {
+        "behaviour_label": "fraud",
+        "confidence": 0.8987941109047056,
+        "suggested_sections": [
+          "IT Act 66D",
+          "IT Act 66C",
+          "IPC 420",
+          "BNS 318"
+        ],
+        "laws": [
+          "IT Act 2000",
+          "IPC",
+          "BNS 2023"
+        ],
+        "ncrb_motive_hint": "fraud_illegal_gain",
+        "legal_severity_hint": "high",
+        "disclaimer": "Advisory mapping for research triage only — not a legal determination."
+      },
+      {
+        "behaviour_label": "fraud",
+        "confidence": 0.9088326634495185,
+        "suggested_sections": [
+          "IT Act 66D",
+          "IT Act 66C",
+          "IPC 420",
+          "BNS 318"
+        ],
+        "laws": [
+          "IT Act 2000",
+          "IPC",
+          "BNS 2023"
+        ],
+        "ncrb_motive_hint": "fraud_illegal_gain",
+        "legal_severity_hint": "high",
+        "disclaimer": "Advisory mapping for research triage only — not a legal determination."
+      },
+      {
+        "behaviour_label": "fraud",
+        "confidence": 0.8376875190390636,
+        "suggested_sections": [
+          "IT Act 66D",
+          "IT Act 66C",
+          "IPC 420",
+          "BNS 318"
+        ],
+        "laws": [
+          "IT Act 2000",
+          "IPC",
+          "BNS 2023"
+        ],
+        "ncrb_motive_hint": "fraud_illegal_gain",
+        "legal_severity_hint": "high",
+        "disclaimer": "Advisory mapping for research triage only — not a legal determination."
+      },
+      {
+        "behaviour_label": "phishing",
+        "confidence": 0.6486249932136563,
+        "suggested_sections": [
+          "IT Act 66C",
+          "IT Act 66D",
+          "IPC 420"
+        ],
+        "laws": [
+          "IT Act 2000",
+          "IPC"
+        ],
+        "ncrb_motive_hint": "fraud_illegal_gain",
+        "legal_severity_hint": "high",
+        "disclaimer": "Advisory mapping for research triage only — not a legal determination."
+      },
+      {
+        "behaviour_label": "malware_indicator",
+        "confidence": 0.887219496365149,
+        "suggested_sections": [
+          "IT Act 66",
+          "IT Act 43"
+        ],
+        "laws": [
+          "IT Act 2000"
+        ],
+        "ncrb_motive_hint": "terror_disrupt",
+        "legal_severity_hint": "critical",
+        "disclaimer": "Advisory mapping for research triage only — not a legal determination."
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "label": "fraud",
+      "confidence": 0.8987941109047056,
+      "risk_level": "critical",
+      "base_votes": {
+        "logistic_regression": {
+          "benign": 0.0007814613442394152,
+          "evidence_tampering": 0.0007405171574718643,
+          "fraud": 0.9948232899959913,
+          "harassment": 0.0006170467516686682,
+          "malware_indicator": 0.0006488541918137348,
+          "phishing": 0.0010404366193648951,
+          "threat": 0.0006342051259012354,
+          "trafficking_signal": 0.0007141888135490033
+        },
+        "random_forest": {
+          "benign": 0.17372757594214192,
+          "evidence_tampering": 0.05664604963618983,
+          "fraud": 0.39763017253428357,
+          "harassment": 0.04073649791865986,
+          "malware_indicator": 0.04170718694557713,
+          "phishing": 0.11696740106730433,
+          "threat": 0.15752782369823093,
+          "trafficking_signal": 0.015057292257612447
+        },
+        "gradient_boosting": {
+          "benign": 0.0004606386856654521,
+          "evidence_tampering": 2.813030178450719e-06,
+          "fraud": 0.9983082197261846,
+          "harassment": 6.569539640983901e-05,
+          "malware_indicator": 2.8272272737376238e-06,
+          "phishing": 0.0005042239986261251,
+          "threat": 0.0006538281632501784,
+          "trafficking_signal": 1.7537724116171226e-06
+        },
+        "linear_svm": {
+          "benign": 0.032429158846661275,
+          "evidence_tampering": 0.03498186373662928,
+          "fraud": 0.7723093972367437,
+          "harassment": 0.033439182223327014,
+          "malware_indicator": 0.03630667311631689,
+          "phishing": 0.040116451645799724,
+          "threat": 0.02575393602921049,
+          "trafficking_signal": 0.024663337165311508
+        },
+        "multinomial_nb": {
+          "benign": 0.0,
+          "evidence_tampering": 0.0,
+          "fraud": 1.0,
+          "harassment": 0.0,
+          "malware_indicator": 0.0,
+          "phishing": 0.0,
+          "threat": 0.0,
+          "trafficking_signal": 0.0
+        }
+      },
+      "stacking_proba": {
+        "benign": 0.009952768066657038,
+        "evidence_tampering": 0.009137661611057316,
+        "fraud": 0.9344294389848945,
+        "harassment": 0.009153977910364106,
+        "malware_indicator": 0.009102350453856666,
+        "phishing": 0.009677360953698588,
+        "threat": 0.00994062610769285,
+        "trafficking_signal": 0.008605815911779006
+      },
+      "anomaly_score": 0.02209382883617017,
+      "feature_highlights": [
+        "char_len=70.000",
+        "word_len=13.000",
+        "entropy=4.246",
+        "avg_word_len=4.231",
+        "threat_hits=1.000",
+        "fraud_hits=1.000"
+      ]
+    },
+    {
+      "label": "fraud",
+      "confidence": 0.9088326634495185,
+      "risk_level": "critical",
+      "base_votes": {
+        "logistic_regression": {
+          "benign": 0.0004807436181578944,
+          "evidence_tampering": 0.0004369004241535248,
+          "fraud": 0.9968072019640973,
+          "harassment": 0.0003585034216294478,
+          "malware_indicator": 0.0003311318112704699,
+          "phishing": 0.0008932686835858584,
+          "threat": 0.0004106331083238775,
+          "trafficking_signal": 0.0002816169687816814
+        },
+        "random_forest": {
+          "benign": 0.19020935413767215,
+          "evidence_tampering": 0.03408230866445359,
+          "fraud": 0.4655145914096028,
+          "harassment": 0.03659512710983347,
+          "malware_indicator": 0.02162952292449471,
+          "phishing": 0.12445456724830059,
+          "threat": 0.1235683473591414,
+          "trafficking_signal": 0.003946181146501335
+        },
+        "gradient_boosting": {
+          "benign": 0.0001054603787085565,
+          "evidence_tampering": 6.440258648911411e-07,
+          "fraud": 0.9996782763026306,
+          "harassment": 1.2813876069438545e-05,
+          "malware_indicator": 6.455715570106166e-07,
+          "phishing": 0.00011543896659967838,
+          "threat": 8.631997958999277e-05,
+          "trafficking_signal": 4.0089897996540114e-07
+        },
+        "linear_svm": {
+          "benign": 0.028578287071485017,
+          "evidence_tampering": 0.02980389746932015,
+          "fraud": 0.7996119204364825,
+          "harassment": 0.02873002939082078,
+          "malware_indicator": 0.02522604608384041,
+          "phishing": 0.047421349356868515,
+          "threat": 0.02255695917298763,
+          "trafficking_signal": 0.018071511018195013
+        },
+        "multinomial_nb": {
+          "benign": 0.0,
+          "evidence_tampering": 0.0,
+          "fraud": 1.0,
+          "harassment": 0.0,
+          "malware_indicator": 0.0,
+          "phishing": 0.0,
+          "threat": 0.0,
+          "trafficking_signal": 0.0
+        }
+      },
+      "stacking_proba": {
+        "benign": 0.009429523543597442,
+        "evidence_tampering": 0.008322525425831508,
+        "fraud": 0.9392612679101872,
+        "harassment": 0.008503239747586261,
+        "malware_indicator": 0.008272118981848927,
+        "phishing": 0.009210474227812265,
+        "threat": 0.00910701584363256,
+        "trafficking_signal": 0.007893834319503856
+      },
+      "anomaly_score": 0.06476458938396218,
+      "feature_highlights": [
+        "char_len=49.000",
+        "word_len=13.000",
+        "entropy=4.719",
+        "avg_word_len=2.462",
+        "fraud_hits=1.000",
+        "unique_word_ratio=1.000"
+      ]
+    },
+    {
+      "label": "fraud",
+      "confidence": 0.8376875190390636,
+      "risk_level": "high",
+      "base_votes": {
+        "logistic_regression": {
+          "benign": 0.015675210577453098,
+          "evidence_tampering": 0.006033257661161204,
+          "fraud": 0.9441330970897046,
+          "harassment": 0.007442095907746519,
+          "malware_indicator": 0.005230293447692619,
+          "phishing": 0.009338125510135435,
+          "threat": 0.007435038385679968,
+          "trafficking_signal": 0.004712881420426432
+        },
+        "random_forest": {
+          "benign": 0.21646817916102631,
+          "evidence_tampering": 0.025790628013141494,
+          "fraud": 0.3658761478893183,
+          "harassment": 0.05328591958693275,
+          "malware_indicator": 0.024885469586804824,
+          "phishing": 0.15477631059433042,
+          "threat": 0.15478673901841,
+          "trafficking_signal": 0.004130606150035836
+        },
+        "gradient_boosting": {
+          "benign": 0.06379848274833894,
+          "evidence_tampering": 0.00038960483106446344,
+          "fraud": 0.8105424486651231,
+          "harassment": 0.00897738097548791,
+          "malware_indicator": 0.0003866073914249735,
+          "phishing": 0.06983505093840617,
+          "threat": 0.04582973065195974,
+          "trafficking_signal": 0.00024069379819456475
+        },
+        "linear_svm": {
+          "benign": 0.08475883112062604,
+          "evidence_tampering": 0.05378452851886003,
+          "fraud": 0.5845771266335572,
+          "harassment": 0.06246584355679122,
+          "malware_indicator": 0.0552294096772375,
+          "phishing": 0.07872532570991511,
+          "threat": 0.046827260295962576,
+          "trafficking_signal": 0.03363167448705032
+        },
+        "multinomial_nb": {
+          "benign": 0.0,
+          "evidence_tampering": 0.0,
+          "fraud": 1.0,
+          "harassment": 0.0,
+          "malware_indicator": 0.0,
+          "phishing": 0.0,
+          "threat": 0.0,
+          "trafficking_signal": 0.0
+        }
+      },
+      "stacking_proba": {
+        "benign": 0.01853252487299156,
+        "evidence_tampering": 0.014191178114535396,
+        "fraud": 0.8897361563378835,
+        "harassment": 0.015126648143034757,
+        "malware_indicator": 0.014323312653030001,
+        "phishing": 0.017725175504168265,
+        "threat": 0.01690281597834671,
+        "trafficking_signal": 0.013462188396009798
+      },
+      "anomaly_score": 0.10257643831483315,
+      "feature_highlights": [
+        "char_len=70.000",
+        "word_len=21.000",
+        "entropy=5.381",
+        "avg_word_len=2.000",
+        "unique_word_ratio=0.952",
+        "punct_ratio=0.329"
+      ]
+    },
+    {
+      "label": "phishing",
+      "confidence": 0.6486249932136563,
+      "risk_level": "medium",
+      "base_votes": {
+        "logistic_regression": {
+          "benign": 0.0003587065993302519,
+          "evidence_tampering": 0.0002906239289576075,
+          "fraud": 0.0014646238903034874,
+          "harassment": 0.0002686840973189909,
+          "malware_indicator": 0.00024983947991766845,
+          "phishing": 0.9968359385917398,
+          "threat": 0.000313671107874832,
+          "trafficking_signal": 0.00021791230455724776
+        },
+        "random_forest": {
+          "benign": 0.11363787444793072,
+          "evidence_tampering": 0.013846439176165518,
+          "fraud": 0.6029059823560184,
+          "harassment": 0.024483553219134885,
+          "malware_indicator": 0.016205240161499934,
+          "phishing": 0.15486165066869764,
+          "threat": 0.07214172645872013,
+          "trafficking_signal": 0.0019175335118327907
+        },
+        "gradient_boosting": {
+          "benign": 0.0002432861421623741,
+          "evidence_tampering": 1.485700791528067e-06,
+          "fraud": 0.9269776688509265,
+          "harassment": 2.956028143702785e-05,
+          "malware_indicator": 1.4742704957774198e-06,
+          "phishing": 0.0725708419581481,
+          "threat": 0.00017476494559655163,
+          "trafficking_signal": 9.178504422456556e-07
+        },
+        "linear_svm": {
+          "benign": 0.04340604560739928,
+          "evidence_tampering": 0.06653943025459437,
+          "fraud": 0.09517408246898473,
+          "harassment": 0.03458768832716241,
+          "malware_indicator": 0.03199119329363049,
+          "phishing": 0.6477122637578401,
+          "threat": 0.05376848287231278,
+          "trafficking_signal": 0.02682081341807592
+        },
+        "multinomial_nb": {
+          "benign": 0.0,
+          "evidence_tampering": 0.0,
+          "fraud": 0.0,
+          "harassment": 0.0,
+          "malware_indicator": 0.0,
+          "phishing": 1.0,
+          "threat": 0.0,
+          "trafficking_signal": 0.0
+        }
+      },
+      "stacking_proba": {
+        "benign": 0.03242942446471647,
+        "evidence_tampering": 0.029009863740303583,
+        "fraud": 0.13331672117226023,
+        "harassment": 0.029214426345343547,
+        "malware_indicator": 0.028508745821201553,
+        "phishing": 0.6885943762543176,
+        "threat": 0.03181315444934894,
+        "trafficking_signal": 0.027113287752508097
+      },
+      "anomaly_score": 0.057715551316579794,
+      "feature_highlights": [
+        "char_len=56.000",
+        "word_len=16.000",
+        "entropy=4.821",
+        "avg_word_len=2.188",
+        "fraud_hits=2.000",
+        "caps_words=1.000"
+      ]
+    },
+    {
+      "label": "malware_indicator",
+      "confidence": 0.887219496365149,
+      "risk_level": "critical",
+      "base_votes": {
+        "logistic_regression": {
+          "benign": 0.0002472589179980488,
+          "evidence_tampering": 0.0003175888130344852,
+          "fraud": 0.00028346925240878377,
+          "harassment": 0.0002418899511501407,
+          "malware_indicator": 0.9981709370657593,
+          "phishing": 0.000284504930490627,
+          "threat": 0.0002813111295764465,
+          "trafficking_signal": 0.00017303993958220853
+        },
+        "random_forest": {
+          "benign": 0.09013655433749415,
+          "evidence_tampering": 0.2072210636769773,
+          "fraud": 0.12855949845927014,
+          "harassment": 0.031163534383021683,
+          "malware_indicator": 0.3888943237431917,
+          "phishing": 0.07047469020169408,
+          "threat": 0.08135822666208267,
+          "trafficking_signal": 0.0021921085362684237
+        },
+        "gradient_boosting": {
+          "benign": 4.969409588941264e-07,
+          "evidence_tampering": 3.6284955748881634e-09,
+          "fraud": 7.722936033275768e-06,
+          "harassment": 6.038040009978311e-08,
+          "malware_indicator": 0.9999903490554222,
+          "phishing": 5.439611677701741e-07,
+          "threat": 8.212055375022231e-07,
+          "trafficking_signal": 1.8919846965351044e-09
+        },
+        "linear_svm": {
+          "benign": 0.032111258587189946,
+          "evidence_tampering": 0.04267537782244127,
+          "fraud": 0.020767197562180012,
+          "harassment": 0.04203001986732558,
+          "malware_indicator": 0.762092483983943,
+          "phishing": 0.04389609474690661,
+          "threat": 0.03358617813689131,
+          "trafficking_signal": 0.02284138929312228
+        },
+        "multinomial_nb": {
+          "benign": 0.0,
+          "evidence_tampering": 0.0,
+          "fraud": 0.0,
+          "harassment": 0.0,
+          "malware_indicator": 1.0,
+          "phishing": 0.0,
+          "threat": 0.0,
+          "trafficking_signal": 0.0
+        }
+      },
+      "stacking_proba": {
+        "benign": 0.01173180270320224,
+        "evidence_tampering": 0.013103665982978517,
+        "fraud": 0.01181934653580619,
+        "harassment": 0.011297875975181155,
+        "malware_indicator": 0.9181217381473336,
+        "phishing": 0.011627302752024187,
+        "threat": 0.011789509363920684,
+        "trafficking_signal": 0.010508758539553627
+      },
+      "anomaly_score": 0.06231952367854232,
+      "feature_highlights": [
+        "char_len=46.000",
+        "word_len=10.000",
+        "entropy=4.176",
+        "avg_word_len=3.700",
+        "unique_word_ratio=1.000",
+        "digit_ratio=0.196"
+      ]
+    }
+  ],
+  "forensic_findings": {
+    "analyzed_at": "2026-12-01T09:58:35.002431+00:00",
+    "item_count": 5,
+    "ioc_summary": {
+      "ipv4": [
+        "203.0.113.44"
+      ]
+    },
+    "evidence_items": [
+      {
+        "index": 0,
+        "sha256": "c5e8e78cbf314f5646605e29382425f9fcb4f36148ba473312ce17354f81104c",
+        "length": 50,
+        "iocs": {
+          "urls": [],
+          "emails": [],
+          "ipv4": [],
+          "crypto_wallets": [],
+          "hashes_md5": []
+        },
+        "predicted_label": "fraud",
+        "risk_level": "critical",
+        "preservation_note": "hash-locked content fingerprint for chain-of-custody demo"
+      },
+      {
+        "index": 1,
+        "sha256": "61e225263c99bac796c1ce7f04229d3c719efb4505924538bc779597f4b7417f",
+        "length": 42,
+        "iocs": {
+          "urls": [],
+          "emails": [],
+          "ipv4": [],
+          "crypto_wallets": [],
+          "hashes_md5": []
+        },
+        "predicted_label": "fraud",
+        "risk_level": "critical",
+        "preservation_note": "hash-locked content fingerprint for chain-of-custody demo"
+      },
+      {
+        "index": 2,
+        "sha256": "4452bc7ca60cfa400ca7f34e2a4e05fe27a9894d94f92dc36878ec585d9b6abc",
+        "length": 43,
+        "iocs": {
+          "urls": [],
+          "emails": [],
+          "ipv4": [],
+          "crypto_wallets": [],
+          "hashes_md5": []
+        },
+        "predicted_label": "fraud",
+        "risk_level": "high",
+        "preservation_note": "hash-locked content fingerprint for chain-of-custody demo"
+      },
+      {
+        "index": 3,
+        "sha256": "1a05c9b7459bc64a46a261707148906233418a1d59602f4657a3e557ba3c7d7f",
+        "length": 50,
+        "iocs": {
+          "urls": [],
+          "emails": [],
+          "ipv4": [],
+          "crypto_wallets": [],
+          "hashes_md5": []
+        },
+        "predicted_label": "phishing",
+        "risk_level": "medium",
+        "preservation_note": "hash-locked content fingerprint for chain-of-custody demo"
+      },
+      {
+        "index": 4,
+        "sha256": "b48b6ed316b08eba8d785318c1bb56f299015e886476c080233f94ba1e976b07",
+        "length": 46,
+        "iocs": {
+          "urls": [],
+          "emails": [],
+          "ipv4": [
+            "203.0.113.44"
+          ],
+          "crypto_wallets": [],
+          "hashes_md5": []
+        },
+        "predicted_label": "malware_indicator",
+        "risk_level": "critical",
+        "preservation_note": "hash-locked content fingerprint for chain-of-custody demo"
+      }
+    ],
+    "integrity": "SHA-256 fingerprints generated for each evidence unit"
+  },
+  "algorithm": "HybridStackedForensicEnsemble (LR+RF+GB+SVM+NB + IsolationForest stacking)"
+}

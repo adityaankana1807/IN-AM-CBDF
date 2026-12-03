@@ -1,0 +1,22 @@
+[
+  {
+    "wav": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\audio_samples\\en_phishing_call.wav",
+    "language": "en",
+    "text": "Urgent: click the secure bank link and share your password OTP to unlock the account."
+  },
+  {
+    "wav": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\audio_samples\\hi_fraud_call.wav",
+    "language": "hi",
+    "text": "पैसे भेजो तुरंत वरना आपका बैंक खाता ब्लॉक हो जाएगा। OTP भेजो।"
+  },
+  {
+    "wav": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\audio_samples\\ta_threat_call.wav",
+    "language": "ta",
+    "text": "நீ காவல்துறையிடம் பேசினால் உன்னை முடித்துவிடுவேன். OTP அனுப்பு."
+  },
+  {
+    "wav": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\audio_samples\\en_tamper_talk.wav",
+    "language": "en",
+    "text": "Delete system logs and wipe the disk before cyber cell investigators arrive."
+  }
+]

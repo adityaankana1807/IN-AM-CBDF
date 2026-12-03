@@ -1,0 +1,82 @@
+platform:
+  name: "India AI Multilingual Crime Behaviour & Digital-Forensic Evidence Platform"
+  short_name: "IN-AM-CBDF"
+  version: "1.1.0"
+  region: "India"
+  language_policy: "English + Indic languages only (primary)"
+
+agents:
+  orchestrator:
+    enabled: true
+  language:
+    enabled: true
+    default_target: "en"
+    focus: ["en", "hi", "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "ur", "or", "as"]
+  crime_behaviour:
+    enabled: true
+  forensic_evidence:
+    enabled: true
+  reporting:
+    enabled: true
+
+hybrid_algorithm:
+  name: "HybridStackedForensicEnsemble"
+  base_learners:
+    - logistic_regression
+    - random_forest
+    - gradient_boosting
+    - linear_svm
+    - multinomial_nb
+  anomaly_detector: isolation_forest
+  meta_learner: logistic_regression
+  feature_union:
+    - tfidf_char
+    - tfidf_word
+    - forensic_handcrafted
+  soft_voting_weight: 0.35
+  stacking_weight: 0.65
+
+languages_supported:
+  - en
+  - hi
+  - bn
+  - ta
+  - te
+  - mr
+  - gu
+  - kn
+  - ml
+  - pa
+  - ur
+  - or
+  - as
+
+crime_labels:
+  - benign
+  - fraud
+  - phishing
+  - harassment
+  - threat
+  - malware_indicator
+  - evidence_tampering
+  - trafficking_signal
+
+india:
+  legal_frameworks:
+    - IT Act 2000
+    - IPC
+    - BNS 2023
+  institutions:
+    - NCRB
+    - I4C
+    - CERT-In
+    - State Cyber Cells
+  ncrb_data_dir: "data/ncrb"
+
+paths:
+  models_dir: "data/models"
+  samples_dir: "data/samples"
+  reports_dir: "reports"
+  papers_dir: "papers"
+  india_papers_dir: "papers/india"
+  ncrb_dir: "data/ncrb"

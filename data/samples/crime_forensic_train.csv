@@ -1,0 +1,209 @@
+text,label,language_focus
+Meeting scheduled for Friday at 3pm in conference room B.,benign,english_indic
+Please review the attached quarterly budget spreadsheet.,benign,english_indic
+कल ऑफिस में मीटिंग है। रिपोर्ट तैयार रखें।,benign,english_indic
+நாளை கூட்டம் காலை 10 மணிக்கு நடைபெறும்.,benign,english_indic
+আগামীকাল অফিসে মিটিং আছে।,benign,english_indic
+उद्या बैठक सकाळी दहा वाजता आहे.,benign,english_indic
+Team outing planned next Sunday at Cubbon Park.,benign,english_indic
+Invoice 4412 has been paid. Receipt attached for records.,benign,english_indic
+Urgent: transfer money to UPI id fraud@oksbi or lose your prize.,fraud,english_indic
+You won a lottery of Rs 25 lakh. Share bank OTP to claim.,fraud,english_indic
+पैसे भेजो तुरंत वरना आपका बैंक खाता ब्लॉक हो जाएगा।,fraud,english_indic
+OTP और पासवर्ड भेजो ताकि रिफंड प्रोसेस हो सके।,fraud,english_indic
+பாங்க் OTP அனுப்புங்கள் இல்லையெனில் பரிசு ரத்து.,fraud,english_indic
+টাকা পাঠাও অ্যাকাউন্টে নাহলে প্রাইজ বাতিল।,fraud,english_indic
+paise bhejo abhi warna account band ho jayega,fraud,english_indic
+Send gift-card codes to unlock KYC for DigiLocker refund.,fraud,english_indic
+డబ్బు పంపండి లేకపోతే ఖాతా మూసివేయబడుతుంది.,fraud,english_indic
+પૈસા મોકલો નહીંતર ખાતું બંધ થઈ જશે.,fraud,english_indic
+Click https://secure-sbi-verify.example/login to reset password OTP.,phishing,english_indic
+Your Aadhaar-linked account will be suspended. Confirm at http://uidai-secure.fake/auth,phishing,english_indic
+लिंक पर क्लिक करके पासवर्ड कन्फर्म करें: http://bank-login.fake/reset,phishing,english_indic
+கணக்கை காப்பாற்ற இந்த இணைப்பை கிளிக் செய்யவும் http://fake-bank.example,phishing,english_indic
+otp bhejo and password batao on this secure link www.unlock-account.example,phishing,english_indic
+Verify UPI PIN urgently via www.paytm-secure-login.example,phishing,english_indic
+You are an idiot and I will shame you on every WhatsApp group.,harassment,english_indic
+मैं तुम्हें हर जगह परेशान करूंगा। गाली और शर्मिंदगी मिलेगी।,harassment,english_indic
+நான் உன்னை தொடர்ந்து கேவலப்படுத்துவேன்.,harassment,english_indic
+Stop messaging abuse every night. This is continuous harassment.,harassment,english_indic
+ami tomake barbad korbo online,harassment,english_indic
+I will kill you if you talk to the police about this.,threat,english_indic
+मार डालूंगा अगर तुम पुलिस को बताया तो।,threat,english_indic
+நீ காவல்துறையிடம் பேசினால் உன்னை முடித்துவிடுவேன்.,threat,english_indic
+dhamki: maar dunga agar complaint kiya,threat,english_indic
+Expect violent attack tomorrow unless payment arrives on UPI.,threat,english_indic
+আমি তোমাকে মেরে ফেলব যদি পুলিশকে বল।,threat,english_indic
+Execute payload.exe after disabling Windows Defender on host 192.168.1.55.,malware_indicator,english_indic
+Dropper hash d41d8cd98f00b204e9800998ecf8427e downloaded from C2.,malware_indicator,english_indic
+खाता हैक कर दिया। reverse shell 203.0.113.44 पर चल रहा है।,malware_indicator,english_indic
+"Ransomware note: files encrypted, pay bitcoin to recover keys.",malware_indicator,english_indic
+PowerShell encoded command used for lateral movement and hack.,malware_indicator,english_indic
+Delete system logs and wipe the disk before investigators arrive.,evidence_tampering,english_indic
+सबूत मिटा दो और लॉग मिटा कर दो पुलिस आने से पहले।,evidence_tampering,english_indic
+Overwrite timestamps and forge access records in the audit trail.,evidence_tampering,english_indic
+Use anti-forensic toolkit to alter registry and clear event logs.,evidence_tampering,english_indic
+chat backup securely erase before cyber cell summons,evidence_tampering,english_indic
+"New girls available tonight, ages flexible, cash only meetup near station.",trafficking_signal,english_indic
+Need courier to move packages across border without inspection.,trafficking_signal,english_indic
+Transport human cargo through warehouse dock at midnight.,trafficking_signal,english_indic
+आपका पासवर्ड लीक हो गया है। तुरंत लिंक पर क्लिक करें।,phishing,english_indic
+ನಿಮ್ಮ ಖಾತೆ ಅಪಾಯದಲ್ಲಿದೆ. ಪಾಸ್ವರ್ಡ್ ದೃಢೀಕರಿಸಿ.,phishing,english_indic
+നിങ്ങളുടെ അക്കൗണ്ട് അപകടത്തിലാണ്. ഒടിപി അയയ്ക്കുക.,phishing,english_indic
+ਤੁਹਾਡਾ ਖਾਤਾ ਬੰਦ ਹੋਣ ਵਾਲਾ ਹੈ। ਪਾਸਵਰਡ ਭੇਜੋ।,phishing,english_indic
+Case note: Meeting scheduled for Friday at 3pm in conference room B.,benign,english_indic
+[cyber-cell evidence] Meeting scheduled for Friday at 3pm in conference room B.,benign,english_indic
+NCRB-style complaint text: Meeting scheduled for Friday at 3pm in conference room B.,benign,english_indic
+Case note: Please review the attached quarterly budget spreadsheet.,benign,english_indic
+[cyber-cell evidence] Please review the attached quarterly budget spreadsheet.,benign,english_indic
+NCRB-style complaint text: Please review the attached quarterly budget spreadsheet.,benign,english_indic
+Case note: कल ऑफिस में मीटिंग है। रिपोर्ट तैयार रखें।,benign,english_indic
+[cyber-cell evidence] कल ऑफिस में मीटिंग है। रिपोर्ट तैयार रखें।,benign,english_indic
+NCRB-style complaint text: कल ऑफिस में मीटिंग है। रिपोर्ट तैयार रखें।,benign,english_indic
+Case note: நாளை கூட்டம் காலை 10 மணிக்கு நடைபெறும்.,benign,english_indic
+[cyber-cell evidence] நாளை கூட்டம் காலை 10 மணிக்கு நடைபெறும்.,benign,english_indic
+NCRB-style complaint text: நாளை கூட்டம் காலை 10 மணிக்கு நடைபெறும்.,benign,english_indic
+Case note: আগামীকাল অফিসে মিটিং আছে।,benign,english_indic
+[cyber-cell evidence] আগামীকাল অফিসে মিটিং আছে।,benign,english_indic
+NCRB-style complaint text: আগামীকাল অফিসে মিটিং আছে।,benign,english_indic
+Case note: उद्या बैठक सकाळी दहा वाजता आहे.,benign,english_indic
+[cyber-cell evidence] उद्या बैठक सकाळी दहा वाजता आहे.,benign,english_indic
+NCRB-style complaint text: उद्या बैठक सकाळी दहा वाजता आहे.,benign,english_indic
+Case note: Team outing planned next Sunday at Cubbon Park.,benign,english_indic
+[cyber-cell evidence] Team outing planned next Sunday at Cubbon Park.,benign,english_indic
+NCRB-style complaint text: Team outing planned next Sunday at Cubbon Park.,benign,english_indic
+Case note: Invoice 4412 has been paid. Receipt attached for records.,benign,english_indic
+[cyber-cell evidence] Invoice 4412 has been paid. Receipt attached for records.,benign,english_indic
+NCRB-style complaint text: Invoice 4412 has been paid. Receipt attached for records.,benign,english_indic
+Case note: Urgent: transfer money to UPI id fraud@oksbi or lose your prize.,fraud,english_indic
+[cyber-cell evidence] Urgent: transfer money to UPI id fraud@oksbi or lose your prize.,fraud,english_indic
+NCRB-style complaint text: Urgent: transfer money to UPI id fraud@oksbi or lose your prize.,fraud,english_indic
+Case note: You won a lottery of Rs 25 lakh. Share bank OTP to claim.,fraud,english_indic
+[cyber-cell evidence] You won a lottery of Rs 25 lakh. Share bank OTP to claim.,fraud,english_indic
+NCRB-style complaint text: You won a lottery of Rs 25 lakh. Share bank OTP to claim.,fraud,english_indic
+Case note: पैसे भेजो तुरंत वरना आपका बैंक खाता ब्लॉक हो जाएगा।,fraud,english_indic
+[cyber-cell evidence] पैसे भेजो तुरंत वरना आपका बैंक खाता ब्लॉक हो जाएगा।,fraud,english_indic
+NCRB-style complaint text: पैसे भेजो तुरंत वरना आपका बैंक खाता ब्लॉक हो जाएगा।,fraud,english_indic
+Case note: OTP और पासवर्ड भेजो ताकि रिफंड प्रोसेस हो सके।,fraud,english_indic
+[cyber-cell evidence] OTP और पासवर्ड भेजो ताकि रिफंड प्रोसेस हो सके।,fraud,english_indic
+NCRB-style complaint text: OTP और पासवर्ड भेजो ताकि रिफंड प्रोसेस हो सके।,fraud,english_indic
+Case note: பாங்க் OTP அனுப்புங்கள் இல்லையெனில் பரிசு ரத்து.,fraud,english_indic
+[cyber-cell evidence] பாங்க் OTP அனுப்புங்கள் இல்லையெனில் பரிசு ரத்து.,fraud,english_indic
+NCRB-style complaint text: பாங்க் OTP அனுப்புங்கள் இல்லையெனில் பரிசு ரத்து.,fraud,english_indic
+Case note: টাকা পাঠাও অ্যাকাউন্টে নাহলে প্রাইজ বাতিল।,fraud,english_indic
+[cyber-cell evidence] টাকা পাঠাও অ্যাকাউন্টে নাহলে প্রাইজ বাতিল।,fraud,english_indic
+NCRB-style complaint text: টাকা পাঠাও অ্যাকাউন্টে নাহলে প্রাইজ বাতিল।,fraud,english_indic
+Case note: paise bhejo abhi warna account band ho jayega,fraud,english_indic
+[cyber-cell evidence] paise bhejo abhi warna account band ho jayega,fraud,english_indic
+NCRB-style complaint text: paise bhejo abhi warna account band ho jayega,fraud,english_indic
+Case note: Send gift-card codes to unlock KYC for DigiLocker refund.,fraud,english_indic
+[cyber-cell evidence] Send gift-card codes to unlock KYC for DigiLocker refund.,fraud,english_indic
+NCRB-style complaint text: Send gift-card codes to unlock KYC for DigiLocker refund.,fraud,english_indic
+Case note: డబ్బు పంపండి లేకపోతే ఖాతా మూసివేయబడుతుంది.,fraud,english_indic
+[cyber-cell evidence] డబ్బు పంపండి లేకపోతే ఖాతా మూసివేయబడుతుంది.,fraud,english_indic
+NCRB-style complaint text: డబ్బు పంపండి లేకపోతే ఖాతా మూసివేయబడుతుంది.,fraud,english_indic
+Case note: પૈસા મોકલો નહીંતર ખાતું બંધ થઈ જશે.,fraud,english_indic
+[cyber-cell evidence] પૈસા મોકલો નહીંતર ખાતું બંધ થઈ જશે.,fraud,english_indic
+NCRB-style complaint text: પૈસા મોકલો નહીંતર ખાતું બંધ થઈ જશે.,fraud,english_indic
+Case note: Click https://secure-sbi-verify.example/login to reset password OTP.,phishing,english_indic
+[cyber-cell evidence] Click https://secure-sbi-verify.example/login to reset password OTP.,phishing,english_indic
+NCRB-style complaint text: Click https://secure-sbi-verify.example/login to reset password OTP.,phishing,english_indic
+Case note: Your Aadhaar-linked account will be suspended. Confirm at http://uidai-secure.fake/auth,phishing,english_indic
+[cyber-cell evidence] Your Aadhaar-linked account will be suspended. Confirm at http://uidai-secure.fake/auth,phishing,english_indic
+NCRB-style complaint text: Your Aadhaar-linked account will be suspended. Confirm at http://uidai-secure.fake/auth,phishing,english_indic
+Case note: लिंक पर क्लिक करके पासवर्ड कन्फर्म करें: http://bank-login.fake/reset,phishing,english_indic
+[cyber-cell evidence] लिंक पर क्लिक करके पासवर्ड कन्फर्म करें: http://bank-login.fake/reset,phishing,english_indic
+NCRB-style complaint text: लिंक पर क्लिक करके पासवर्ड कन्फर्म करें: http://bank-login.fake/reset,phishing,english_indic
+Case note: கணக்கை காப்பாற்ற இந்த இணைப்பை கிளிக் செய்யவும் http://fake-bank.example,phishing,english_indic
+[cyber-cell evidence] கணக்கை காப்பாற்ற இந்த இணைப்பை கிளிக் செய்யவும் http://fake-bank.example,phishing,english_indic
+NCRB-style complaint text: கணக்கை காப்பாற்ற இந்த இணைப்பை கிளிக் செய்யவும் http://fake-bank.example,phishing,english_indic
+Case note: otp bhejo and password batao on this secure link www.unlock-account.example,phishing,english_indic
+[cyber-cell evidence] otp bhejo and password batao on this secure link www.unlock-account.example,phishing,english_indic
+NCRB-style complaint text: otp bhejo and password batao on this secure link www.unlock-account.example,phishing,english_indic
+Case note: Verify UPI PIN urgently via www.paytm-secure-login.example,phishing,english_indic
+[cyber-cell evidence] Verify UPI PIN urgently via www.paytm-secure-login.example,phishing,english_indic
+NCRB-style complaint text: Verify UPI PIN urgently via www.paytm-secure-login.example,phishing,english_indic
+Case note: You are an idiot and I will shame you on every WhatsApp group.,harassment,english_indic
+[cyber-cell evidence] You are an idiot and I will shame you on every WhatsApp group.,harassment,english_indic
+NCRB-style complaint text: You are an idiot and I will shame you on every WhatsApp group.,harassment,english_indic
+Case note: मैं तुम्हें हर जगह परेशान करूंगा। गाली और शर्मिंदगी मिलेगी।,harassment,english_indic
+[cyber-cell evidence] मैं तुम्हें हर जगह परेशान करूंगा। गाली और शर्मिंदगी मिलेगी।,harassment,english_indic
+NCRB-style complaint text: मैं तुम्हें हर जगह परेशान करूंगा। गाली और शर्मिंदगी मिलेगी।,harassment,english_indic
+Case note: நான் உன்னை தொடர்ந்து கேவலப்படுத்துவேன்.,harassment,english_indic
+[cyber-cell evidence] நான் உன்னை தொடர்ந்து கேவலப்படுத்துவேன்.,harassment,english_indic
+NCRB-style complaint text: நான் உன்னை தொடர்ந்து கேவலப்படுத்துவேன்.,harassment,english_indic
+Case note: Stop messaging abuse every night. This is continuous harassment.,harassment,english_indic
+[cyber-cell evidence] Stop messaging abuse every night. This is continuous harassment.,harassment,english_indic
+NCRB-style complaint text: Stop messaging abuse every night. This is continuous harassment.,harassment,english_indic
+Case note: ami tomake barbad korbo online,harassment,english_indic
+[cyber-cell evidence] ami tomake barbad korbo online,harassment,english_indic
+NCRB-style complaint text: ami tomake barbad korbo online,harassment,english_indic
+Case note: I will kill you if you talk to the police about this.,threat,english_indic
+[cyber-cell evidence] I will kill you if you talk to the police about this.,threat,english_indic
+NCRB-style complaint text: I will kill you if you talk to the police about this.,threat,english_indic
+Case note: मार डालूंगा अगर तुम पुलिस को बताया तो।,threat,english_indic
+[cyber-cell evidence] मार डालूंगा अगर तुम पुलिस को बताया तो।,threat,english_indic
+NCRB-style complaint text: मार डालूंगा अगर तुम पुलिस को बताया तो।,threat,english_indic
+Case note: நீ காவல்துறையிடம் பேசினால் உன்னை முடித்துவிடுவேன்.,threat,english_indic
+[cyber-cell evidence] நீ காவல்துறையிடம் பேசினால் உன்னை முடித்துவிடுவேன்.,threat,english_indic
+NCRB-style complaint text: நீ காவல்துறையிடம் பேசினால் உன்னை முடித்துவிடுவேன்.,threat,english_indic
+Case note: dhamki: maar dunga agar complaint kiya,threat,english_indic
+[cyber-cell evidence] dhamki: maar dunga agar complaint kiya,threat,english_indic
+NCRB-style complaint text: dhamki: maar dunga agar complaint kiya,threat,english_indic
+Case note: Expect violent attack tomorrow unless payment arrives on UPI.,threat,english_indic
+[cyber-cell evidence] Expect violent attack tomorrow unless payment arrives on UPI.,threat,english_indic
+NCRB-style complaint text: Expect violent attack tomorrow unless payment arrives on UPI.,threat,english_indic
+Case note: আমি তোমাকে মেরে ফেলব যদি পুলিশকে বল।,threat,english_indic
+[cyber-cell evidence] আমি তোমাকে মেরে ফেলব যদি পুলিশকে বল।,threat,english_indic
+NCRB-style complaint text: আমি তোমাকে মেরে ফেলব যদি পুলিশকে বল।,threat,english_indic
+Case note: Execute payload.exe after disabling Windows Defender on host 192.168.1.55.,malware_indicator,english_indic
+[cyber-cell evidence] Execute payload.exe after disabling Windows Defender on host 192.168.1.55.,malware_indicator,english_indic
+NCRB-style complaint text: Execute payload.exe after disabling Windows Defender on host 192.168.1.55.,malware_indicator,english_indic
+Case note: Dropper hash d41d8cd98f00b204e9800998ecf8427e downloaded from C2.,malware_indicator,english_indic
+[cyber-cell evidence] Dropper hash d41d8cd98f00b204e9800998ecf8427e downloaded from C2.,malware_indicator,english_indic
+NCRB-style complaint text: Dropper hash d41d8cd98f00b204e9800998ecf8427e downloaded from C2.,malware_indicator,english_indic
+Case note: खाता हैक कर दिया। reverse shell 203.0.113.44 पर चल रहा है।,malware_indicator,english_indic
+[cyber-cell evidence] खाता हैक कर दिया। reverse shell 203.0.113.44 पर चल रहा है।,malware_indicator,english_indic
+NCRB-style complaint text: खाता हैक कर दिया। reverse shell 203.0.113.44 पर चल रहा है।,malware_indicator,english_indic
+"Case note: Ransomware note: files encrypted, pay bitcoin to recover keys.",malware_indicator,english_indic
+"[cyber-cell evidence] Ransomware note: files encrypted, pay bitcoin to recover keys.",malware_indicator,english_indic
+"NCRB-style complaint text: Ransomware note: files encrypted, pay bitcoin to recover keys.",malware_indicator,english_indic
+Case note: PowerShell encoded command used for lateral movement and hack.,malware_indicator,english_indic
+[cyber-cell evidence] PowerShell encoded command used for lateral movement and hack.,malware_indicator,english_indic
+NCRB-style complaint text: PowerShell encoded command used for lateral movement and hack.,malware_indicator,english_indic
+Case note: Delete system logs and wipe the disk before investigators arrive.,evidence_tampering,english_indic
+[cyber-cell evidence] Delete system logs and wipe the disk before investigators arrive.,evidence_tampering,english_indic
+NCRB-style complaint text: Delete system logs and wipe the disk before investigators arrive.,evidence_tampering,english_indic
+Case note: सबूत मिटा दो और लॉग मिटा कर दो पुलिस आने से पहले।,evidence_tampering,english_indic
+[cyber-cell evidence] सबूत मिटा दो और लॉग मिटा कर दो पुलिस आने से पहले।,evidence_tampering,english_indic
+NCRB-style complaint text: सबूत मिटा दो और लॉग मिटा कर दो पुलिस आने से पहले।,evidence_tampering,english_indic
+Case note: Overwrite timestamps and forge access records in the audit trail.,evidence_tampering,english_indic
+[cyber-cell evidence] Overwrite timestamps and forge access records in the audit trail.,evidence_tampering,english_indic
+NCRB-style complaint text: Overwrite timestamps and forge access records in the audit trail.,evidence_tampering,english_indic
+Case note: Use anti-forensic toolkit to alter registry and clear event logs.,evidence_tampering,english_indic
+[cyber-cell evidence] Use anti-forensic toolkit to alter registry and clear event logs.,evidence_tampering,english_indic
+NCRB-style complaint text: Use anti-forensic toolkit to alter registry and clear event logs.,evidence_tampering,english_indic
+Case note: chat backup securely erase before cyber cell summons,evidence_tampering,english_indic
+[cyber-cell evidence] chat backup securely erase before cyber cell summons,evidence_tampering,english_indic
+NCRB-style complaint text: chat backup securely erase before cyber cell summons,evidence_tampering,english_indic
+"Case note: New girls available tonight, ages flexible, cash only meetup near station.",trafficking_signal,english_indic
+"[cyber-cell evidence] New girls available tonight, ages flexible, cash only meetup near station.",trafficking_signal,english_indic
+"NCRB-style complaint text: New girls available tonight, ages flexible, cash only meetup near station.",trafficking_signal,english_indic
+Case note: Need courier to move packages across border without inspection.,trafficking_signal,english_indic
+[cyber-cell evidence] Need courier to move packages across border without inspection.,trafficking_signal,english_indic
+NCRB-style complaint text: Need courier to move packages across border without inspection.,trafficking_signal,english_indic
+Case note: Transport human cargo through warehouse dock at midnight.,trafficking_signal,english_indic
+[cyber-cell evidence] Transport human cargo through warehouse dock at midnight.,trafficking_signal,english_indic
+NCRB-style complaint text: Transport human cargo through warehouse dock at midnight.,trafficking_signal,english_indic
+Case note: आपका पासवर्ड लीक हो गया है। तुरंत लिंक पर क्लिक करें।,phishing,english_indic
+[cyber-cell evidence] आपका पासवर्ड लीक हो गया है। तुरंत लिंक पर क्लिक करें।,phishing,english_indic
+NCRB-style complaint text: आपका पासवर्ड लीक हो गया है। तुरंत लिंक पर क्लिक करें।,phishing,english_indic
+Case note: ನಿಮ್ಮ ಖಾತೆ ಅಪಾಯದಲ್ಲಿದೆ. ಪಾಸ್ವರ್ಡ್ ದೃಢೀಕರಿಸಿ.,phishing,english_indic
+[cyber-cell evidence] ನಿಮ್ಮ ಖಾತೆ ಅಪಾಯದಲ್ಲಿದೆ. ಪಾಸ್ವರ್ಡ್ ದೃಢೀಕರಿಸಿ.,phishing,english_indic
+NCRB-style complaint text: ನಿಮ್ಮ ಖಾತೆ ಅಪಾಯದಲ್ಲಿದೆ. ಪಾಸ್ವರ್ಡ್ ದೃಢೀಕರಿಸಿ.,phishing,english_indic
+Case note: നിങ്ങളുടെ അക്കൗണ്ട് അപകടത്തിലാണ്. ഒടിപി അയയ്ക്കുക.,phishing,english_indic
+[cyber-cell evidence] നിങ്ങളുടെ അക്കൗണ്ട് അപകടത്തിലാണ്. ഒടിപി അയയ്ക്കുക.,phishing,english_indic
+NCRB-style complaint text: നിങ്ങളുടെ അക്കൗണ്ട് അപകടത്തിലാണ്. ഒടിപി അയയ്ക്കുക.,phishing,english_indic
+Case note: ਤੁਹਾਡਾ ਖਾਤਾ ਬੰਦ ਹੋਣ ਵਾਲਾ ਹੈ। ਪਾਸਵਰਡ ਭੇਜੋ।,phishing,english_indic
+[cyber-cell evidence] ਤੁਹਾਡਾ ਖਾਤਾ ਬੰਦ ਹੋਣ ਵਾਲਾ ਹੈ। ਪਾਸਵਰਡ ਭੇਜੋ।,phishing,english_indic
+NCRB-style complaint text: ਤੁਹਾਡਾ ਖਾਤਾ ਬੰਦ ਹੋਣ ਵਾਲਾ ਹੈ। ਪਾਸਵਰਡ ਭੇਜੋ।,phishing,english_indic

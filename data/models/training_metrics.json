@@ -1,0 +1,30 @@
+{
+  "train_accuracy": 1.0,
+  "train_macro_f1": 1.0,
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "classes": [
+    "benign",
+    "evidence_tampering",
+    "fraud",
+    "harassment",
+    "malware_indicator",
+    "phishing",
+    "threat",
+    "trafficking_signal"
+  ],
+  "train_report": "                    precision    recall  f1-score   support\n\n            benign       1.00      1.00      1.00        24\nevidence_tampering       1.00      1.00      1.00        15\n             fraud       1.00      1.00      1.00        30\n        harassment       1.00      1.00      1.00        15\n malware_indicator       1.00      1.00      1.00        15\n          phishing       1.00      1.00      1.00        30\n            threat       1.00      1.00      1.00        18\ntrafficking_signal       1.00      1.00      1.00         9\n\n          accuracy                           1.00       156\n         macro avg       1.00      1.00      1.00       156\n      weighted avg       1.00      1.00      1.00       156\n",
+  "test_report": "                    precision    recall  f1-score   support\n\n            benign       1.00      1.00      1.00         8\nevidence_tampering       1.00      1.00      1.00         5\n             fraud       1.00      1.00      1.00        10\n        harassment       1.00      1.00      1.00         5\n malware_indicator       1.00      1.00      1.00         5\n          phishing       1.00      1.00      1.00        10\n            threat       1.00      1.00      1.00         6\ntrafficking_signal       1.00      1.00      1.00         3\n\n          accuracy                           1.00        52\n         macro avg       1.00      1.00      1.00        52\n      weighted avg       1.00      1.00      1.00        52\n",
+  "model_path": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\models\\hybrid_stacked_forensic.joblib",
+  "algorithm": "HybridStackedForensicEnsemble",
+  "integrated_learners": [
+    "LogisticRegression",
+    "RandomForest",
+    "GradientBoosting",
+    "CalibratedLinearSVM",
+    "MultinomialNB",
+    "IsolationForest",
+    "StackingMetaLogisticRegression",
+    "SoftVotingFusion"
+  ]
+}

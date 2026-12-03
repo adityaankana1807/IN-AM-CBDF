@@ -1,0 +1,164 @@
+{
+  "case_id": "WEB-AUDIO",
+  "generated_at": "2026-12-01T10:05:34.198033+00:00",
+  "detected_languages": [
+    "hi"
+  ],
+  "behaviour_profile": {
+    "dominant_behaviours": {
+      "fraud": 1
+    },
+    "high_risk_items": 1,
+    "avg_confidence": 0.9345684136259338,
+    "avg_anomaly": -1.2083712790045276e-05,
+    "india_legal_enrichment": [
+      {
+        "behaviour_label": "fraud",
+        "confidence": 0.9345684136259338,
+        "suggested_sections": [
+          "IT Act 66D",
+          "IT Act 66C",
+          "IPC 420",
+          "BNS 318"
+        ],
+        "laws": [
+          "IT Act 2000",
+          "IPC",
+          "BNS 2023"
+        ],
+        "ncrb_motive_hint": "fraud_illegal_gain",
+        "legal_severity_hint": "high",
+        "disclaimer": "Advisory mapping for research triage only — not a legal determination."
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "label": "fraud",
+      "confidence": 0.9345684136259338,
+      "risk_level": "critical",
+      "base_votes": {
+        "logistic_regression": {
+          "benign": 6.290387647206145e-05,
+          "evidence_tampering": 6.836100745899777e-05,
+          "fraud": 0.9993390382947236,
+          "harassment": 6.049234089378056e-05,
+          "malware_indicator": 5.209780908258238e-05,
+          "phishing": 0.00030506202200150006,
+          "threat": 6.73323441136986e-05,
+          "trafficking_signal": 4.4712305253726404e-05
+        },
+        "random_forest": {
+          "benign": 0.10142830338481164,
+          "evidence_tampering": 0.01891514848426235,
+          "fraud": 0.6598428469513113,
+          "harassment": 0.021895211327341253,
+          "malware_indicator": 0.020429178858220355,
+          "phishing": 0.08900096980331333,
+          "threat": 0.08657080767890714,
+          "trafficking_signal": 0.0019175335118327907
+        },
+        "gradient_boosting": {
+          "benign": 8.80235375377747e-06,
+          "evidence_tampering": 5.3754249309312976e-08,
+          "fraud": 0.9999740283332165,
+          "harassment": 1.0695227108179377e-06,
+          "malware_indicator": 5.4079932929133737e-08,
+          "phishing": 9.635226361067724e-06,
+          "threat": 6.323183315035676e-06,
+          "trafficking_signal": 3.3546460615657417e-08
+        },
+        "linear_svm": {
+          "benign": 0.0146295466120279,
+          "evidence_tampering": 0.01846741796546668,
+          "fraud": 0.8720126360136482,
+          "harassment": 0.01595372122046804,
+          "malware_indicator": 0.012094011203967964,
+          "phishing": 0.03949247177534104,
+          "threat": 0.01521569673085263,
+          "trafficking_signal": 0.012134498478227522
+        },
+        "multinomial_nb": {
+          "benign": 0.0,
+          "evidence_tampering": 0.0,
+          "fraud": 1.0,
+          "harassment": 0.0,
+          "malware_indicator": 0.0,
+          "phishing": 0.0,
+          "threat": 0.0,
+          "trafficking_signal": 0.0
+        }
+      },
+      "stacking_proba": {
+        "benign": 0.007589482915734666,
+        "evidence_tampering": 0.006874139163657528,
+        "fraud": 0.9498255617760474,
+        "harassment": 0.007045701446427704,
+        "malware_indicator": 0.006909718890448498,
+        "phishing": 0.007616431216064147,
+        "threat": 0.007529082042826605,
+        "trafficking_signal": 0.006609882548793446
+      },
+      "anomaly_score": -1.2083712790045276e-05,
+      "feature_highlights": [
+        "char_len=87.000",
+        "word_len=20.000",
+        "entropy=5.119",
+        "fraud_hits=4.000",
+        "avg_word_len=2.950",
+        "caps_words=1.000"
+      ]
+    }
+  ],
+  "forensic_findings": {
+    "analyzed_at": "2026-12-01T10:05:34.197702+00:00",
+    "item_count": 1,
+    "ioc_summary": {},
+    "evidence_items": [
+      {
+        "index": 0,
+        "sha256": "9f61c88502ebd0bb17bb45e151bbb25c6570261498ac35ffb2cdff06fa22117d",
+        "length": 61,
+        "iocs": {
+          "urls": [],
+          "emails": [],
+          "ipv4": [],
+          "crypto_wallets": [],
+          "hashes_md5": []
+        },
+        "predicted_label": "fraud",
+        "risk_level": "critical",
+        "preservation_note": "hash-locked content fingerprint for chain-of-custody demo"
+      }
+    ],
+    "integrity": "SHA-256 fingerprints generated for each evidence unit",
+    "audio_findings": [
+      {
+        "path": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\audio_samples\\hi_fraud_call.wav",
+        "transcript": "पैसे भेजो तुरंत वरना आपका बैंक खाता ब्लॉक हो जाएगा। OTP भेजो।",
+        "asr_language": "hi",
+        "asr_confidence": 0.92,
+        "engine": "sidecar_json",
+        "segments": [],
+        "acoustics": {
+          "path": "D:\\DOWNLOADS\\CAPSTONE PROJECT\\data\\audio_samples\\hi_fraud_call.wav",
+          "format": "wav",
+          "channels": 1,
+          "sample_width_bytes": 2,
+          "sample_rate_hz": 16000,
+          "duration_sec": 2.2,
+          "rms_energy": 0.16446,
+          "peak_amplitude": 0.34995,
+          "zero_crossing_rate": 0.0554,
+          "silence_ratio": 0.1093,
+          "clipping_ratio": 0.0,
+          "possible_edit_hint": false,
+          "sha256": "37e0dfd78773e417b60f5b32123b920aa1e66585ea88e0f7e6fb60f7a63dcb59",
+          "size_bytes": 70444
+        },
+        "status": "ok"
+      }
+    ]
+  },
+  "algorithm": "HybridStackedForensicEnsemble (LR+RF+GB+SVM+NB + IsolationForest stacking)"
+}

@@ -1,0 +1,16 @@
+code,law,title,label
+IT_66,IT Act 2000,Computer related offences,hacking_computer_related
+IT_66C,IT Act 2000,Identity theft,identity_theft
+IT_66D,IT Act 2000,Cheating by personation using computer,online_cheating
+IT_66E,IT Act 2000,Violation of privacy,privacy_violation
+IT_66F,IT Act 2000,Cyber terrorism,cyber_terrorism
+IT_67,IT Act 2000,Publishing obscene material in electronic form,obscene_content
+IT_67A,IT Act 2000,Publishing sexually explicit material,sexually_explicit_content
+IT_67B,IT Act 2000,Child sexual abuse material,csam_indicator
+IPC_419,IPC,Cheating by personation,cheating_personation
+IPC_420,IPC,Cheating and dishonestly inducing delivery of property,fraud
+IPC_503,IPC,Criminal intimidation,threat
+IPC_507,IPC,Criminal intimidation by anonymous communication,anonymous_threat
+IPC_509,IPC,Word/gesture intended to insult modesty of woman,harassment
+BNS_318,BNS 2023,Cheating (successor framing),fraud
+BNS_351,BNS 2023,Criminal intimidation (successor framing),threat

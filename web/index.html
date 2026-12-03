@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAKSHYA — India Multilingual Crime & Forensic Analysis</title>
+  <meta name="description" content="English + Indic AI platform for crime behaviour classification and digital-forensic evidence triage, aligned with NCRB / IT Act / IPC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">SAKSH<span>YA</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#analyze">Analyze</a>
+        <a href="#audio">Audio</a>
+        <a href="#ncrb">NCRB Pulse</a>
+        <a href="#method">Method</a>
+        <a class="nav-cta" href="#analyze">Open workspace</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-plane" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <p class="brand-mark">SAKSH<em>YA</em></p>
+        <h1>Evidence that speaks English and Indic.</h1>
+        <p>
+          Local AI workspace for multilingual crime-behaviour triage and digital-forensic evidence analysis across India.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#analyze">Start analysis</a>
+          <a class="btn btn-ghost" href="#ncrb">View NCRB pulse</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="analyze">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Analyze evidence</h2>
+          <p>
+            Paste complaint text, chats, or case notes in English or Indic scripts. Agents detect language, classify behaviour, map IT Act / IPC hints, and extract IoCs.
+          </p>
+        </div>
+
+        <div class="workspace reveal">
+          <div class="panel">
+            <h3>Evidence input</h3>
+            <label for="caseId">Case ID</label>
+            <input id="caseId" type="text" value="WEB-CASE-001" />
+
+            <label for="evidence">Evidence text (one item per line)</label>
+            <textarea id="evidence" placeholder="Paste English or Indic evidence lines…"></textarea>
+
+            <div class="chip-row" id="samples">
+              <button type="button" class="chip" data-sample="en">English phishing</button>
+              <button type="button" class="chip" data-sample="hi">Hindi fraud</button>
+              <button type="button" class="chip" data-sample="ta">Tamil threat mix</button>
+              <button type="button" class="chip" data-sample="mix">Multilingual pack</button>
+            </div>
+
+            <div class="actions">
+              <button class="btn btn-primary" id="analyzeBtn" type="button">Run multi-agent analysis</button>
+              <button class="btn btn-ghost" id="clearBtn" type="button">Clear</button>
+            </div>
+            <div class="status-line" id="status">Ready on localhost.</div>
+          </div>
+
+          <div class="panel">
+            <h3>Results</h3>
+            <div id="results" class="results-empty">Run an analysis to see labels, risk, languages, and legal section hints.</div>
+            <div id="agentTrace" class="meta" style="margin-top:1rem;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="audio">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Audio evidence</h2>
+          <p>
+            Upload call recordings or voice notes. SAKSHYA runs acoustic triage, English/Indic transcription, then the same crime–forensic agent chain.
+          </p>
+        </div>
+        <div class="workspace reveal">
+          <div class="panel">
+            <h3>Upload / record</h3>
+            <label for="audioCaseId">Case ID</label>
+            <input id="audioCaseId" type="text" value="AUDIO-CASE-001" />
+
+            <label for="audioFiles">Audio files (wav, mp3, m4a, webm, ogg)</label>
+            <input id="audioFiles" type="file" accept="audio/*,.wav,.mp3,.m4a,.webm,.ogg" multiple />
+
+            <div class="actions" style="margin:0.85rem 0;">
+              <button class="btn btn-ghost" id="recBtn" type="button">Record clip</button>
+              <button class="btn btn-ghost" id="stopRecBtn" type="button" disabled>Stop</button>
+            </div>
+            <audio id="recPreview" controls style="width:100%; margin-bottom:0.85rem; display:none;"></audio>
+
+            <label>Demo samples</label>
+            <div class="chip-row" id="audioSamples"></div>
+
+            <div class="actions">
+              <button class="btn btn-primary" id="audioAnalyzeBtn" type="button">Analyze audio</button>
+            </div>
+            <div class="status-line" id="audioStatus">Ready for audio evidence.</div>
+          </div>
+          <div class="panel">
+            <h3>Audio results</h3>
+            <div id="audioResults" class="results-empty">Transcripts, acoustics, labels and IT Act/IPC hints appear here.</div>
+            <div id="audioTrace" class="meta" style="margin-top:1rem;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ncrb">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>NCRB cybercrime pulse</h2>
+          <p>All-India trend and high-volume states from local NCRB-derived datasets for situational context.</p>
+        </div>
+        <div class="ncrb-grid reveal">
+          <div class="panel">
+            <h3>All India</h3>
+            <div class="meta" id="ncrbSource">Loading…</div>
+            <div class="stat-big" id="ncrbLatest">—</div>
+            <div class="meta" id="ncrbLatestLabel">registered cybercrime cases</div>
+            <div class="trend" id="ncrbTrend"></div>
+          </div>
+          <div class="panel">
+            <h3>Top states / UTs (2024)</h3>
+            <ul class="state-list" id="ncrbStates"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="method">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Built for English + Indic India</h2>
+          <p>One hybrid algorithm fuses multiple learners; agents coordinate language, behaviour, forensics, and reporting.</p>
+        </div>
+        <div class="split reveal">
+          <div class="panel">
+            <h3>Languages in focus</h3>
+            <div class="lang-cloud" id="langCloud"></div>
+          </div>
+          <div class="panel">
+            <h3>HybridStackedForensicEnsemble</h3>
+            <div class="algo-flow">
+              <div class="algo-step"><strong>Features</strong> — word/char TF-IDF + forensic signals</div>
+              <div class="algo-step"><strong>Base learners</strong> — LR, Random Forest, Gradient Boosting, SVM, NB</div>
+              <div class="algo-step"><strong>Fusion</strong> — stacking meta-LR + soft voting + Isolation Forest risk</div>
+              <div class="algo-step"><strong>India map</strong> — IT Act / IPC / BNS advisory sections</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>© SAKSHYA · Local research prototype · Not a legal determination</div>
+      <div>API · <a href="/docs">/docs</a> · <a href="/health">/health</a></div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

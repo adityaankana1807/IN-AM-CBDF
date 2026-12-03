@@ -1,0 +1,6 @@
+{
+  "text": "Delete system logs and wipe the disk before cyber cell investigators arrive.",
+  "language": "en",
+  "confidence": 0.92,
+  "note": "Demo sidecar transcript for SAKSHYA audio pipeline (replace with Whisper ASR in production)."
+}
